@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Политика конфиденциальности — Uzby</title>
+    <style>
+      :root {
+        --bg: #faf7f2;
+        --card: #ffffff;
+        --border: #e6dfd3;
+        --text: #1c252c;
+        --muted: #5a6670;
+        --accent: #0e7490;
+        --accent-soft: #e6f6f9;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        padding: 32px 16px 48px;
+        background: var(--bg);
+        color: var(--text);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        line-height: 1.6;
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        padding: 28px 24px;
+        box-shadow: 0 4px 16px -4px rgba(28, 37, 44, 0.06);
+      }
+      .badge {
+        display: inline-block;
+        padding: 4px 10px;
+        border-radius: 999px;
+        background: var(--accent-soft);
+        color: var(--accent);
+        font-size: 12px;
+        font-weight: 700;
+      }
+      h1 {
+        margin: 12px 0 6px;
+        font-size: 26px;
+        line-height: 1.25;
+      }
+      .meta {
+        margin: 0 0 24px;
+        color: var(--muted);
+        font-size: 14px;
+      }
+      h2 {
+        margin: 24px 0 8px;
+        font-size: 18px;
+        color: var(--accent);
+      }
+      p {
+        margin: 0 0 12px;
+      }
+      .contact {
+        padding: 14px 16px;
+        border-radius: 14px;
+        border: 1px solid var(--border);
+        background: var(--bg);
+      }
+      a {
+        color: var(--accent);
+        font-weight: 600;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <span class="badge">Uzby · uz.uzby.app</span>
+      <h1>Политика конфиденциальности</h1>
+      <p class="meta">Дата обновления: 18.12.2026 · Офлайн-тренажёр узбекского языка для Android</p>
+
+      <p>
+        Настоящая политика конфиденциальности описывает, как мобильное приложение
+        <strong>Uzby</strong> (идентификатор пакета <code>uz.uzby.app</code>) обращается с данными пользователей.
+      </p>
+
+      <h2>1. Какие данные собираются</h2>
+      <p>
+        Приложение <strong>не собирает и не передаёт</strong> на внешние серверы персональные данные пользователей.
+        В приложении нет регистрации, учётных записей и облачной синхронизации. Весь учебный прогресс,
+        история занятий, статистика, имя профиля и локальные настройки хранятся исключительно
+        на устройстве пользователя в локальной базе данных SQLite.
+      </p>
+
+      <h2>2. Реклама и сторонние сервисы</h2>
+      <p>
+        Для показа рекламы (добровольные ролики с вознаграждением за дополнительные сердца или заморозку
+        серии и редкие межстраничные паузы после уроков) в приложении используется
+        <strong>Рекламная сеть Яндекса (Yandex Mobile Ads SDK)</strong>.
+      </p>
+      <p>
+        При наличии подключения к сети рекламный SDK Яндекса может получать и обрабатывать по шифрованному
+        протоколу HTTPS рекламный идентификатор устройства Android (<code>AD_ID</code>), технические данные об
+        устройстве, приблизительное местоположение, сведения о взаимодействии с рекламой и диагностику сбоев в
+        соответствии с
+        <a href="https://yandex.ru/legal/confidential/" target="_blank" rel="noopener noreferrer">Политикой конфиденциальности Яндекса</a>.
+        Учебный прогресс, история уроков и локальные настройки Uzby хранятся исключительно на устройстве в
+        SQLite и никогда не передаются в рекламный SDK или третьим лицам.
+      </p>
+      <p>
+        Вы можете в любой момент отключить показ персонализированной рекламы в разделе
+        <strong>«Настройки → Реклама → Персонализация рекламы»</strong> внутри приложения, а также сбросить
+        или ограничить рекламный идентификатор в системных настройках Android.
+      </p>
+
+      <h2>3. Резервные копии и уведомления</h2>
+      <p>
+        Пользователь может по собственной инициативе экспортировать или импортировать резервную копию
+        своего прогресса в виде локального файла. При включении напоминаний в настройках приложение
+        использует только локальные уведомления Android, не передающие данные за пределы устройства.
+      </p>
+
+      <h2>4. Удаление данных</h2>
+      <p>
+        Поскольку все данные хранятся только локально на устройстве, очистка данных приложения
+        в настройках Android или удаление приложения Uzby полностью и безвозвратно удаляет локальную
+        базу данных и весь сохранённый прогресс.
+      </p>
+
+      <h2>5. Контакты</h2>
+      <div class="contact">
+        <p style="margin: 0">
+          По вопросам конфиденциальности и работы приложения обращайтесь на электронную почту:
+          <a href="mailto:Uzby.support@gmail.com">Uzby.support@gmail.com</a>.
+        </p>
+      </div>
+    </main>
+  </body>
+</html>
